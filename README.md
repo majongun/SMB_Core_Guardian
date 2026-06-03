@@ -119,18 +119,9 @@ python -m smb_guardian --config config/testbed.yaml
 
 如果有失败用例，进程退出码为 `1`，可以直接作为 CI gate。
 
-## License 建议
+## License
 
-这个项目建议加开源许可证，否则即使代码放在 GitHub 上，别人也没有明确的复制、修改和使用授权。
-
-推荐选择：
-
-- **MIT License**：最简单宽松，适合工具类项目，企业和个人都容易采用。
-- **Apache License 2.0**：也很宽松，并额外包含专利授权条款，适合更偏企业或基础设施类项目。
-- **GPLv3**：要求衍生作品继续开源，保护性更强，但企业采用门槛更高。
-
-对 SMB Core Guardian 这种 CI 工具，我建议使用 **MIT License**。
-它能最大化传播和采用，后续别人把它接入自己的测试环境也最没有心理负担。
+本仓库使用 [MIT License](LICENSE)。
 
 ## 路线图
 
@@ -198,6 +189,4 @@ The runner prints a terminal summary and writes a JSON report under `reports/`.
 
 ### License
 
-MIT License is recommended for this project because it is simple, permissive,
-and friendly to both personal and enterprise adoption.
-
+This repository is licensed under the [MIT License](LICENSE).

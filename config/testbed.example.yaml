@@ -1,0 +1,28 @@
+target:
+  server: "127.0.0.1"
+  share: "smbtest"
+  domain: ""
+  username: "guardian"
+  password: "guardian-password"
+  smbclient: "smbclient"
+
+runtime:
+  workdir_prefix: "smb_guardian"
+  command_timeout_seconds: 30
+  keep_workdir: false
+
+users:
+  admin:
+    domain: ""
+    username: "guardian-admin"
+    password: "admin-password"
+  readonly:
+    domain: ""
+    username: "guardian-readonly"
+    password: "readonly-password"
+
+features:
+  acl: false
+  lock: false
+  streams: false
+
